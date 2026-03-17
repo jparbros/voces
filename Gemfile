@@ -1,6 +1,6 @@
 source 'http://rubygems.org'
 
-gem 'rails', '3.2.8'
+gem 'rails', '7.2.3'
 
 gem "airbrake"
 gem 'bitly'
